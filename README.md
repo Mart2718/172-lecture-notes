@@ -10,6 +10,7 @@ One repo, one Netlify site. Every set lives in its own folder.
 |---|---|---|
 | `fn1/` | Functions (FN1) | 1.1.1 |
 | `fn2/` | Function Notation (FN2) | 1.2.1 |
+| `fn3/` | Characteristics of a Function's Graph (FN3) | 1.2.2 |
 | `te4/` | Solving Right Triangles (TE4) | 4.3.1 |
 | `te5/` | Law of Sines and Law of Cosines (TE5) | 4.3.2 |
 | `te6/` | Applications of Trigonometry (TE6) | 4.3.3 |
