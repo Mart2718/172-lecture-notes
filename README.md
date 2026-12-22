@@ -8,6 +8,7 @@ One repo, one Netlify site. Every set lives in its own folder.
 
 | Folder | Notes | Book section |
 |---|---|---|
+| `fn1/` | Functions (FN1) | 1.1.1 |
 | `fn2/` | Function Notation (FN2) | 1.2.1 |
 | `te4/` | Solving Right Triangles (TE4) | 4.3.1 |
 | `te5/` | Law of Sines and Law of Cosines (TE5) | 4.3.2 |
